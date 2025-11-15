@@ -1,0 +1,85 @@
+:root {
+  --blue-main: #3f8cff;
+  --blue-light: #e8f1ff;
+  --blue-soft: #f4f8ff;
+}
+
+/* Fondo general */
+body {
+  background: #e9f2ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh; /* ocupa toda la pantalla */
+}
+
+/* Contenedor */
+.todo-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(63, 140, 255, 0.25);
+  border: 1px solid #e6eeff;
+}
+
+/* Item */
+.todo-item {
+  display: flex;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  background: var(--blue-soft);
+}
+.todo-item.completed {
+  background: var(--blue-light);
+  text-decoration: line-through;
+}
+
+.todo-check {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  border: 2px solid var(--blue-main);
+  border-radius: 50%;
+}
+.todo-check.checked {
+  background: var(--blue-main);
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #bcd3ff;
+  background: var(--blue-soft);
+}
+
+button {
+  background: var(--blue-main);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.app-container {
+  max-width: 500px;
+  width: 100%;
+  padding: 25px;
+
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra elementos hijos */
+}
